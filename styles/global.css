@@ -21,7 +21,7 @@ box-sizing: border-box;
 }
 
 body{
-    font: var(--text)
+    font: var(--text);
     color: var(--text-color-primary);
     background-color: var(--bg-color);
 }
@@ -31,7 +31,7 @@ a{
 }
 
 a:hover{
-    color: var(--brand-color-light)
+    color: var(--brand-color-light);
 }
 
 h1, h2, h3{
